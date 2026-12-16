@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SyncAudio Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --text: #1b1b1b; --muted: #5c5c5c; --bg: #ffffff; --rule: #e3e3e3; --accent: #0067c0; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #f0f0f0; --muted: #b4b4b4; --bg: #1c1c1c; --rule: #3a3a3a; --accent: #4cc2ff; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 36px 0 8px; }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.25em; }
+  li { margin: 4px 0; }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  .summary { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; margin: 24px 0; }
+  code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 0.9em; overflow-wrap: anywhere; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>SyncAudio Privacy Policy</h1>
+  <p class="meta">Effective date: 16 December 2026</p>
+
+  <p class="summary"><strong>In short:</strong> SyncAudio does not collect, send or sell any personal data. It has no
+  accounts, no ads, no analytics and no internet connection. The few settings and logs it saves stay on your PC.</p>
+
+  <p>This policy explains how SyncAudio (“the app”), published by Kavin Anghan, handles your information. It covers the
+  version distributed through the Microsoft Store and the stand-alone installer.</p>
+
+  <h2>What the app does with audio</h2>
+  <p>SyncAudio plays the sound from your PC on several playback devices at the same time, such as two pairs of
+  headphones. To do that, it reads the audio your PC is already playing from the device you choose (Windows loopback
+  capture) and sends it to the other devices you select.</p>
+  <ul>
+    <li>The audio is held in memory for a fraction of a second and then played. It is never recorded, saved to a file
+      or sent anywhere.</li>
+    <li>The app does not use your microphone or camera.</li>
+  </ul>
+
+  <h2>Information stored on your PC</h2>
+  <p>The app saves the following in a SyncAudio folder in your Windows user profile (see
+  <a href="#deleting">Deleting your data</a> for where). None of it leaves your PC.</p>
+  <ul>
+    <li><strong>Settings</strong> (<code>settings.json</code>): your chosen source device, the output devices you
+      selected, per-device volume and mute, buffer size, theme, start-minimized option and log level. Devices are
+      identified by the IDs Windows assigns to them.</li>
+    <li><strong>Logs</strong> (<code>logs</code> folder): technical events such as app start-up, the names of the audio
+      devices in use, and errors. Logs are used only for troubleshooting and are deleted automatically after 14 days
+      (7 days for the structured log).</li>
+    <li><strong>Session reports</strong> (<code>reports</code> folder): a short technical summary each time you stop
+      sharing, such as how long each device played, buffer levels and audio dropouts.</li>
+  </ul>
+  <p>The app does not store your name, email address, location, contacts, files or any other personal information.</p>
+
+  <h2>Information we collect</h2>
+  <p>None. SyncAudio contains no analytics, telemetry, crash reporting or advertising code, and it makes no network
+  connections. The publisher never receives your settings, logs, reports or audio.</p>
+  <p>If you choose to send us a log file or report, for example when asking for help, we use it only to answer your
+  request and delete it when we no longer need it.</p>
+
+  <h2>Microsoft Store and Windows</h2>
+  <p>When you get the app from the Microsoft Store, Microsoft handles the purchase, download and updates, and may
+  collect data as described in the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy
+  Statement</a>. Windows itself may also collect diagnostic data according to your Windows privacy settings. The
+  publisher does not control this data and does not receive personal information about you from Microsoft.</p>
+
+  <h2>Sharing and selling</h2>
+  <p>We do not share, sell or rent any information, because we do not collect any.</p>
+
+  <h2>Children</h2>
+  <p>The app does not collect personal information from anyone, including children under 13.</p>
+
+  <h2 id="deleting">Deleting your data</h2>
+  <p>You can delete everything the app has saved at any time:</p>
+  <ul>
+    <li><strong>Microsoft Store version:</strong> uninstall SyncAudio. Windows keeps the app's data inside the app's
+      own package folder and removes it on uninstall. To delete it without uninstalling, close SyncAudio and delete
+      <code>%LOCALAPPDATA%\Packages\KavinAnghan.SyncAudio_bzzvgvctdh1sj\LocalCache\Local\SyncAudio</code>.</li>
+    <li><strong>Stand-alone installer version:</strong> close SyncAudio, press <strong>Windows + R</strong>, enter
+      <code>%LOCALAPPDATA%\SyncAudio</code> and delete the folder. Uninstalling the app does not remove it.</li>
+  </ul>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new version will be posted at this address with a new effective date. If a future
+  version of the app ever collects data, this policy will be updated before that version is released.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy or about SyncAudio: <a href="mailto:KavinAnghan@outlook.com">KavinAnghan@outlook.com</a>.</p>
+
+  <footer>© 2026 Kavin Anghan. SyncAudio is an independent app and is not affiliated with Microsoft.</footer>
+</main>
+</body>
+</html>
